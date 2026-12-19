@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ARSD Senior Secondary School, Delhi — school information, academics, facilities and notices.">
+  <meta name="theme-color" content="#10233f">
+  <title>ARSD Senior Secondary School | Delhi</title>
+  <style>
+    :root{--navy:#10233f;--navy2:#18365d;--gold:#d6b36a;--ink:#172235;--muted:#647187;--paper:#f6f8fb;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    .top{background:#0b192d;color:#e8edf5;font-size:.88rem}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0}
+    header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 3px 18px #0c1e3510}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);font-size:1.12rem}.logo{width:48px;height:48px;border:2px dashed #b8c4d3;border-radius:50%;display:grid;place-items:center;color:#718096;font-size:.68rem;text-align:center;flex-shrink:0}
+    nav{display:flex;gap:20px;align-items:center;font-size:.92rem;font-weight:600}nav a:hover{color:#a77b2b}.menu{display:none;border:1px solid #d5dce6;background:white;padding:8px 12px;border-radius:8px}
+    .hero{background:linear-gradient(110deg,#0d203b 0%,#183b64 68%,#254d73 100%);color:#fff;padding:86px 0 78px;position:relative;overflow:hidden}
+    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff18;border-radius:50%;right:-90px;top:-160px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}
+    .eyebrow{color:#e8c77f;text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700}.hero h1{font-family:Georgia,serif;font-size:clamp(2.3rem,5vw,4.4rem);line-height:1.12;max-width:760px;margin:14px 0}.hero p{max-width:650px;color:#d9e3f0;font-size:1.08rem}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 20px;border-radius:6px;font-weight:700;background:var(--gold);color:#14243a}.btn.alt{border:1px solid #ffffff80;color:#fff;background:transparent}
+    section{padding:68px 0}.section-head{margin-bottom:28px}.kicker{color:#a47b32;text-transform:uppercase;letter-spacing:1.8px;font-size:.75rem;font-weight:800}.section-head h2{font: bold clamp(1.8rem,3vw,2.6rem) Georgia,serif;color:var(--navy);margin:5px 0 8px}.section-head p{color:var(--muted);max-width:700px;margin:0}
+    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:stretch}.about-card,.info-card,.tile,.notice{background:#fff;border:1px solid #e4e9f0;border-radius:12px;padding:25px;box-shadow:0 8px 24px #132b4810}
+    .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.fact{background:#f1f5fa;border-radius:9px;padding:16px}.fact strong{display:block;color:var(--navy);font-size:1.3rem}.fact span{font-size:.85rem;color:var(--muted)}
+    .principal{background:#eaf0f6}.principal blockquote{font:italic 1.25rem Georgia,serif;color:#263c58;margin:0 0 20px}.principal strong{color:var(--navy)}
+    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile h3{margin:8px 0;color:var(--navy)}.tile p{color:var(--muted);margin:0}.tile .symbol{font-size:1.7rem}
+    .soft{background:#edf2f7}.notice-list{display:grid;gap:12px}.notice{display:flex;gap:16px;align-items:flex-start}.date{background:#eef3f8;color:var(--navy);font-weight:800;padding:10px;border-radius:8px;min-width:62px;text-align:center}.notice p{margin:0;color:var(--muted)}
+    .admission{background:linear-gradient(110deg,#10233f,#1b4168);color:#fff}.admission h2{font: bold 2.3rem Georgia,serif;margin:0 0 8px}.admission p{color:#dce6f2;max-width:720px}
+    footer{background:#0b192d;color:#d9e1ec;padding:36px 0}.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.foot strong{color:#fff}.small{font-size:.86rem;color:#aebdd0}
+    @media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 4%;box-shadow:0 12px 20px #10233f18;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.about-grid{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}}
+    @media(max-width:520px){.hero{padding:64px 0}.grid3{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.notice{padding:16px}.brand{font-size:.98rem}}
+  </style>
+</head>
+<body>
+  <div class="top"><div class="wrap"><span>Atma Ram Sanatan Dharma Senior Secondary School, Delhi</span><span>School Timings: 7:50 AM – 1:50 PM</span></div></div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#home"><span class="logo">LOGO<br>PLACEHOLDER</span><span>ARSD Senior Secondary School</span></a>
+    <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu ☰</button>
+    <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#academics">Academics</a><a href="#facilities">Facilities</a><a href="#notices">Notices</a><a href="#admissions">Admissions</a><a href="#contact">Contact</a></nav>
+  </div></header>
+  <main>
+    <section class="hero" id="home"><div class="wrap">
+      <div class="eyebrow">Established 1938 · Atma Ram Trust</div>
+      <h1>Learning, character and opportunity for every student.</h1>
+      <p>Welcome to ARSD Senior Secondary School. Explore our academic information, school facilities, student activities and important announcements.</p>
+      <div class="actions"><a class="btn" href="#about">Discover our school</a><a class="btn alt" href="#admissions">Admission information</a></div>
+    </div></section>
+    <section id="about"><div class="wrap">
+      <div class="section-head"><div class="kicker">About the school</div><h2>A tradition of education since 1938</h2><p>ARSD Senior Secondary School is associated with Atma Ram Trust. The information below is being prepared for the school's public website and will be confirmed by the school before launch.</p></div>
+      <div class="about-grid"><div class="about-card"><h3>Our school</h3><p>ARSD Senior Secondary School provides school education for boys from Class VI to Class XII. The school follows the CBSE curriculum and English is the medium of instruction.</p><p>Our aim is to support students through academic learning, co-curricular opportunities and a positive school environment.</p></div>
+      <div class="facts"><div class="fact"><strong>1938</strong><span>Year established</span></div><div class="fact"><strong>VI–XII</strong><span>Classes</span></div><div class="fact"><strong>CBSE</strong><span>Board</span></div><div class="fact"><strong>English</strong><span>Medium of instruction</span></div></div></div>
+    </div></section>
+    <section class="soft"><div class="wrap"><div class="section-head"><div class="kicker">School leadership</div><h2>Principal's message</h2></div>
+      <div class="info-card principal"><blockquote>“Education is not only about academic progress; it is also about building confidence, responsibility and character.”</blockquote><strong>Mr Sunil Kumar</strong><div class="small">Principal · ARSD Senior Secondary School</div><p class="small">Draft message for school review. Replace with the Principal's approved message before publication.</p></div>
+    </div></section>
+    <section id="academics"><div class="wrap"><div class="section-head"><div class="kicker">Learning</div><h2>Academics</h2><p>The school offers senior secondary streams as shared for this draft. Detailed subject combinations will be added after confirmation.</p></div>
+      <div class="grid3"><article class="tile"><div class="symbol">🔬</div><h3>Science</h3><p>Senior secondary Science stream. Subject details to be confirmed.</p></article><article class="tile"><div class="symbol">📊</div><h3>Commerce</h3><p>Senior secondary Commerce stream. Subject details to be confirmed.</p></article><article class="tile"><div class="symbol">📚</div><h3>Arts</h3><p>Senior secondary Arts stream. Subject details to be confirmed.</p></article></div>
+    </div></section>
+    <section class="soft" id="facilities"><div class="wrap"><div class="section-head"><div class="kicker">Campus life</div><h2>Facilities & activities</h2></div>
+      <div class="grid3"><article class="tile"><div class="symbol">📖</div><h3>Library</h3><p>A space to read, explore and develop knowledge.</p></article><article class="tile"><div class="symbol">💻</div><h3>Computer Lab</h3><p>Computer learning and practical activities.</p></article><article class="tile"><div class="symbol">🧪</div><h3>Science Lab</h3><p>Practical learning to support science education.</p></article><article class="tile"><div class="symbol">🏟️</div><h3>Playground</h3><p>Space for physical activity and outdoor play.</p></article><article class="tile"><div class="symbol">🏐</div><h3>Volleyball</h3><p>Sports activity reported by the school project team.</p></article><article class="tile"><div class="symbol">🤝</div><h3>Student programmes</h3><p>Scouts, Guides and N.C.C. are listed in a public school directory; school confirmation pending.</p></article></div>
+    </div></section>
+    <section id="notices"><div class="wrap"><div class="section-head"><div class="kicker">Stay informed</div><h2>Latest notices</h2><p>Official circulars and announcements will appear here after they are approved by the school.</p></div>
+      <div class="notice-list"><div class="notice"><div class="date">INFO</div><div><strong>Notice board is being prepared</strong><p>School-approved notices and PDF circulars will be published here.</p></div></div></div>
+    </div></section>
+    <section class="admission" id="admissions"><div class="wrap"><div class="eyebrow">Admissions</div><h2>Admission enquiries</h2><p>Admissions are handled offline. Please contact or visit the school office for the current admission process, eligibility and required documents.</p><a class="btn" href="#contact">School contact details</a><p class="small">As reported for this draft, no student fees are charged. The school must verify the exact fee policy and any other compulsory charges before this statement is published as official information.</p></div></section>
+    <section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Get in touch</div><h2>Contact the school</h2><p>Contact information below is awaiting final verification.</p></div>
+      <div class="about-grid"><div class="info-card"><h3>School office</h3><p><strong>ARSD Senior Secondary School</strong></p><p>Ajmeri Gate / Kundewalan area, Delhi — complete official postal address to be confirmed.</p><p><strong>Email:</strong> <a href="mailto:arsd2127079@outlook.com">arsd2127079@outlook.com</a></p><p><strong>Phone:</strong> To be added after confirmation.</p></div><div class="info-card"><h3>School information</h3><p><strong>School hours:</strong> 7:50 AM – 1:50 PM</p><p><strong>Transport:</strong> Not available</p><p><strong>Admission mode:</strong> Offline</p><p><strong>Medium:</strong> English</p></div></div>
+    </div></section>
+  </main>
+  <footer><div class="wrap foot"><div><strong>ARSD Senior Secondary School</strong><div class="small">Delhi · Established 1938</div></div><div class="small">Website draft prepared for school review.<br>Official details, photographs and notices require school approval.</div></div></footer>
+  <script>
+    const menu=document.getElementById('menu'),nav=document.getElementById('nav');
+    menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+  </script>
+</body>
+</html>
