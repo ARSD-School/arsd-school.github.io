@@ -1,76 +1,266 @@
-<!doctype html>
+  <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="ARSD Senior Secondary School, Delhi — school information, academics, facilities and notices.">
-  <meta name="theme-color" content="#10233f">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#07152f">
+  <meta name="description" content="Atma Ram Sanatan Dharma Senior Secondary School, Ajmeri Gate, Delhi. Learning, character and opportunity since 1938.">
   <title>ARSD Senior Secondary School | Delhi</title>
   <style>
-    :root{--navy:#10233f;--navy2:#18365d;--gold:#d6b36a;--ink:#172235;--muted:#647187;--paper:#f6f8fb;--white:#fff}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
-    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
-    .top{background:#0b192d;color:#e8edf5;font-size:.88rem}.top .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:8px 0}
-    header{background:#fff;position:sticky;top:0;z-index:5;box-shadow:0 3px 18px #0c1e3510}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
-    .brand{display:flex;align-items:center;gap:12px;font-weight:800;color:var(--navy);font-size:1.12rem}.logo{width:48px;height:48px;border:2px dashed #b8c4d3;border-radius:50%;display:grid;place-items:center;color:#718096;font-size:.68rem;text-align:center;flex-shrink:0}
-    nav{display:flex;gap:20px;align-items:center;font-size:.92rem;font-weight:600}nav a:hover{color:#a77b2b}.menu{display:none;border:1px solid #d5dce6;background:white;padding:8px 12px;border-radius:8px}
-    .hero{background:linear-gradient(110deg,#0d203b 0%,#183b64 68%,#254d73 100%);color:#fff;padding:86px 0 78px;position:relative;overflow:hidden}
-    .hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #ffffff18;border-radius:50%;right:-90px;top:-160px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff05}
-    .eyebrow{color:#e8c77f;text-transform:uppercase;letter-spacing:2px;font-size:.78rem;font-weight:700}.hero h1{font-family:Georgia,serif;font-size:clamp(2.3rem,5vw,4.4rem);line-height:1.12;max-width:760px;margin:14px 0}.hero p{max-width:650px;color:#d9e3f0;font-size:1.08rem}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{display:inline-block;padding:12px 20px;border-radius:6px;font-weight:700;background:var(--gold);color:#14243a}.btn.alt{border:1px solid #ffffff80;color:#fff;background:transparent}
-    section{padding:68px 0}.section-head{margin-bottom:28px}.kicker{color:#a47b32;text-transform:uppercase;letter-spacing:1.8px;font-size:.75rem;font-weight:800}.section-head h2{font: bold clamp(1.8rem,3vw,2.6rem) Georgia,serif;color:var(--navy);margin:5px 0 8px}.section-head p{color:var(--muted);max-width:700px;margin:0}
-    .about-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:34px;align-items:stretch}.about-card,.info-card,.tile,.notice{background:#fff;border:1px solid #e4e9f0;border-radius:12px;padding:25px;box-shadow:0 8px 24px #132b4810}
-    .facts{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.fact{background:#f1f5fa;border-radius:9px;padding:16px}.fact strong{display:block;color:var(--navy);font-size:1.3rem}.fact span{font-size:.85rem;color:var(--muted)}
-    .principal{background:#eaf0f6}.principal blockquote{font:italic 1.25rem Georgia,serif;color:#263c58;margin:0 0 20px}.principal strong{color:var(--navy)}
-    .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.tile h3{margin:8px 0;color:var(--navy)}.tile p{color:var(--muted);margin:0}.tile .symbol{font-size:1.7rem}
-    .soft{background:#edf2f7}.notice-list{display:grid;gap:12px}.notice{display:flex;gap:16px;align-items:flex-start}.date{background:#eef3f8;color:var(--navy);font-weight:800;padding:10px;border-radius:8px;min-width:62px;text-align:center}.notice p{margin:0;color:var(--muted)}
-    .admission{background:linear-gradient(110deg,#10233f,#1b4168);color:#fff}.admission h2{font: bold 2.3rem Georgia,serif;margin:0 0 8px}.admission p{color:#dce6f2;max-width:720px}
-    footer{background:#0b192d;color:#d9e1ec;padding:36px 0}.foot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}.foot strong{color:#fff}.small{font-size:.86rem;color:#aebdd0}
-    @media(max-width:800px){nav{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;padding:18px 4%;box-shadow:0 12px 20px #10233f18;flex-direction:column;align-items:flex-start}nav.open{display:flex}.menu{display:block}.about-grid{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}}
-    @media(max-width:520px){.hero{padding:64px 0}.grid3{grid-template-columns:1fr}.facts{grid-template-columns:1fr 1fr}.notice{padding:16px}.brand{font-size:.98rem}}
+    :root{
+      --navy:#07152f; --navy2:#0b2148; --blue:#164b9b; --gold:#d8ad55;
+      --gold2:#f0d18c; --ink:#17243a; --muted:#65738a; --paper:#f5f7fb;
+      --white:#fff; --line:rgba(16,39,77,.11); --shadow:0 18px 55px rgba(7,21,47,.12);
+      --radius:22px;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--paper);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .topline{background:#041026;color:#dce6f7;font-size:.82rem;padding:8px 5.5%;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .topline span:last-child{color:var(--gold2)}
+    header{position:sticky;top:0;z-index:50;background:rgba(7,21,47,.94);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.1)}
+    .nav{max-width:1200px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:12px;color:#fff;min-width:0}
+    .logo{width:46px;height:46px;border:1.5px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold2);font-weight:850;font-size:.9rem;letter-spacing:-1px;background:linear-gradient(145deg,rgba(216,173,85,.18),rgba(255,255,255,.03))}
+    .brand strong{display:block;font-size:.95rem;line-height:1.2;letter-spacing:.01em}
+    .brand small{display:block;color:#b9c7dd;font-size:.72rem;margin-top:3px}
+    .links{display:flex;align-items:center;gap:23px;color:#dce6f7;font-size:.88rem}
+    .links a{transition:color .2s ease}
+    .links a:hover,.links a:focus-visible{color:var(--gold2)}
+    .nav-cta{background:var(--gold);color:#111d34!important;padding:9px 15px;border-radius:999px;font-weight:750;box-shadow:0 5px 18px rgba(216,173,85,.2)}
+    .menu-btn{display:none;background:transparent;border:1px solid rgba(255,255,255,.25);color:#fff;border-radius:10px;padding:7px 11px;cursor:pointer}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 82% 20%,rgba(50,111,199,.38),transparent 28%),radial-gradient(circle at 8% 90%,rgba(216,173,85,.15),transparent 26%),linear-gradient(125deg,#06132b 0%,#0b2550 56%,#123e7c 100%);color:#fff;min-height:590px;display:flex;align-items:center}
+    .hero:before{content:"";position:absolute;width:540px;height:540px;border:1px solid rgba(240,209,140,.16);border-radius:50%;right:-150px;top:-190px;box-shadow:0 0 0 45px rgba(240,209,140,.035),0 0 0 95px rgba(240,209,140,.025)}
+    .hero:after{content:"";position:absolute;inset:auto 0 0;height:130px;background:linear-gradient(transparent,rgba(2,12,29,.3));pointer-events:none}
+    .hero-inner{position:relative;z-index:1;max-width:1200px;width:100%;margin:auto;padding:90px 24px 105px}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold2);font-size:.78rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:27px;height:1px;background:var(--gold)}
+    h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.7rem,6vw,5.2rem);line-height:1.04;max-width:780px;margin:22px 0;color:#fff;font-weight:600;letter-spacing:-.035em}
+    h1 em{font-style:normal;color:var(--gold2)}
+    .hero p{max-width:620px;color:#d5e0f2;font-size:1.08rem}
+    .hero-actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:32px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 20px;border-radius:999px;font-weight:800;font-size:.91rem;transition:transform .22s ease,box-shadow .22s ease,background .22s ease;border:1px solid transparent}
+    .btn:hover{transform:translateY(-3px);box-shadow:0 12px 25px rgba(0,0,0,.18)}
+    .btn-gold{background:var(--gold);color:#101c32}
+    .btn-outline{border-color:rgba(255,255,255,.35);color:#fff;background:rgba(255,255,255,.05)}
+    .hero-note{margin-top:42px;display:flex;align-items:center;gap:12px;color:#c3d0e5;font-size:.86rem}
+    .hero-note b{color:var(--gold2)}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--gold)}
+    .quickfacts{max-width:1100px;margin:-48px auto 0;position:relative;z-index:3;padding:0 22px;display:grid;grid-template-columns:repeat(4,1fr)}
+    .fact{background:#fff;padding:24px 18px;text-align:center;border-right:1px solid var(--line);box-shadow:var(--shadow)}
+    .fact:first-child{border-radius:18px 0 0 18px}.fact:last-child{border-radius:0 18px 18px 0;border:0}
+    .fact strong{display:block;color:var(--navy);font:600 1.65rem Georgia,serif}
+    .fact span{font-size:.78rem;color:var(--muted);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+    section{padding:92px 24px}
+    .wrap{max-width:1120px;margin:auto}
+    .section-head{max-width:680px;margin-bottom:38px}
+    .kicker{color:var(--blue);font-size:.75rem;font-weight:850;letter-spacing:.17em;text-transform:uppercase}
+    h2{font:600 clamp(2rem,4vw,3.2rem)/1.12 Georgia,"Times New Roman",serif;color:var(--navy);margin:12px 0 14px;letter-spacing:-.025em}
+    .section-head p,.muted{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
+    .about-panel{min-height:350px;border-radius:var(--radius);padding:34px;background:linear-gradient(145deg,#0b2148,#164b9b);color:#fff;position:relative;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;justify-content:flex-end}
+    .about-panel:before{content:"ARSD";position:absolute;right:-10px;top:5px;font:900 clamp(5rem,14vw,10rem)/1 Georgia,serif;color:rgba(255,255,255,.055);letter-spacing:-.08em}
+    .about-panel:after{content:"";position:absolute;width:220px;height:220px;border:1px solid rgba(240,209,140,.3);border-radius:50%;right:35px;top:55px;box-shadow:0 0 0 24px rgba(240,209,140,.04),0 0 0 48px rgba(240,209,140,.03)}
+    .about-panel .since{position:relative;z-index:1;color:var(--gold2);font-weight:800;letter-spacing:.13em;text-transform:uppercase;font-size:.75rem}
+    .about-panel h3{position:relative;z-index:1;font:600 2rem/1.15 Georgia,serif;max-width:330px;margin:12px 0}
+    .about-panel p{position:relative;z-index:1;color:#d8e4f6;max-width:390px}
+    .about-copy p{margin:0 0 17px;color:var(--muted)}
+    .ticks{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}
+    .tick{padding:13px 14px;border:1px solid var(--line);background:#fff;border-radius:13px;font-weight:750;color:var(--navy);font-size:.88rem}
+    .tick:before{content:"✓";color:#b18431;margin-right:8px;font-weight:900}
+    .academics{background:#fff}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:25px;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+    .card:hover{transform:translateY(-7px);box-shadow:0 18px 40px rgba(7,21,47,.1);border-color:rgba(216,173,85,.65)}
+    .card-icon{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:#edf3fc;color:var(--blue);font-size:1.25rem;margin-bottom:18px}
+    .card h3{color:var(--navy);font-size:1.12rem;margin-bottom:8px}
+    .card p{font-size:.9rem;color:var(--muted)}
+    .band{background:linear-gradient(120deg,#07152f,#10366c);color:#fff}
+    .band h2{color:#fff}.band .section-head p{color:#c7d5e9}
+    .facility-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+    .facility{border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);border-radius:16px;padding:22px 17px;transition:background .2s,transform .2s}
+    .facility:hover{background:rgba(255,255,255,.12);transform:translateY(-4px)}
+    .facility span{display:block;font-size:1.5rem;margin-bottom:10px}
+    .facility strong{color:#fff}
+    .facility small{display:block;color:#b9c9df;margin-top:5px}
+    .principal-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:35px;align-items:center}
+    .principal-mark{background:linear-gradient(145deg,#e8eef8,#fff);border:1px solid var(--line);border-radius:20px;min-height:260px;display:grid;place-items:center;text-align:center;padding:25px}
+    .principal-mark .initial{width:95px;height:95px;border-radius:50%;background:var(--navy);color:var(--gold2);display:grid;place-items:center;font:600 2.2rem Georgia,serif;margin:0 auto 15px;border:4px solid #d9b766;box-shadow:0 0 0 8px #fff}
+    .principal-mark strong{display:block;color:var(--navy)}
+    blockquote{font:italic 1.3rem/1.55 Georgia,serif;color:var(--navy);border-left:3px solid var(--gold);padding-left:25px;margin:15px 0 20px}
+    .principal-copy p{color:var(--muted);font-size:.9rem}
+    .principal-copy .approval{font-size:.76rem;color:#8a5b16;background:#fff8e9;border:1px solid #f0dfb8;padding:9px 12px;border-radius:9px;display:inline-block;margin-top:17px}
+    .notice{background:#fff;border:1px dashed #b8c5d8;border-radius:18px;padding:28px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .notice strong{display:block;color:var(--navy);font-size:1.1rem}
+    .notice p{color:var(--muted);font-size:.9rem;margin-top:4px}
+    .contact{background:#edf2f9}
+    .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .contact-card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:26px}
+    .contact-card h3{color:var(--navy);margin-bottom:14px}
+    .contact-line{padding:10px 0;border-bottom:1px solid var(--line);color:var(--muted);font-size:.92rem}
+    .contact-line:last-child{border:0}
+    .contact-line b{color:var(--navy);display:inline-block;min-width:105px}
+    footer{background:#041026;color:#b7c5d9;padding:30px 24px}
+    .footer-inner{max-width:1120px;margin:auto;display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;font-size:.82rem}
+    .footer-inner strong{color:#fff}
+    .reveal{opacity:0;transform:translateY(24px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
+    .reveal.visible{opacity:1;transform:translateY(0)}
+    .delay1{transition-delay:.1s}.delay2{transition-delay:.2s}.delay3{transition-delay:.3s}
+    @media(max-width:850px){
+      .links{gap:14px;font-size:.8rem}.about-grid{gap:30px}.facility-grid{grid-template-columns:repeat(2,1fr)}
+    }
+    @media(max-width:680px){
+      .topline{justify-content:center;text-align:center}.nav{padding:11px 17px}.menu-btn{display:block}
+      .links{display:none;position:absolute;top:70px;left:12px;right:12px;padding:18px;background:#0a1d3e;border:1px solid rgba(255,255,255,.12);border-radius:15px;flex-direction:column;align-items:stretch;gap:15px}
+      .links.open{display:flex}.links a{font-size:.95rem;padding:3px 5px}.nav-cta{text-align:center}
+      .hero{min-height:570px}.hero-inner{padding:75px 22px 90px}h1{font-size:clamp(2.65rem,13vw,4.2rem)}
+      .quickfacts{grid-template-columns:repeat(2,1fr);margin-top:-35px;padding:0 16px}.fact{padding:18px 10px}.fact:first-child{border-radius:14px 0 0 0}.fact:nth-child(2){border-radius:0 14px 0 0}.fact:nth-child(3){border-radius:0 0 0 14px}.fact:last-child{border-radius:0 0 14px 0}
+      section{padding:70px 20px}.about-grid,.principal-grid,.contact-grid{grid-template-columns:1fr}.about-panel{min-height:280px}
+      .cards{grid-template-columns:1fr}.ticks{grid-template-columns:1fr 1fr}.notice{align-items:flex-start;flex-direction:column}
+    }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
   </style>
 </head>
 <body>
-  <div class="top"><div class="wrap"><span>Atma Ram Sanatan Dharma Senior Secondary School, Delhi</span><span>School Timings: 7:50 AM – 1:50 PM</span></div></div>
-  <header><div class="wrap nav">
-    <a class="brand" href="#home"><span class="logo">LOGO<br>PLACEHOLDER</span><span>ARSD Senior Secondary School</span></a>
-    <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu ☰</button>
-    <nav id="nav"><a href="#home">Home</a><a href="#about">About</a><a href="#academics">Academics</a><a href="#facilities">Facilities</a><a href="#notices">Notices</a><a href="#admissions">Admissions</a><a href="#contact">Contact</a></nav>
-  </div></header>
+  <div class="topline"><span>Atma Ram Sanatan Dharma Senior Secondary School · Delhi</span><span>Established 1938</span></div>
+  <header>
+    <nav class="nav" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="ARSD School home">
+        <div class="logo" aria-hidden="true">ARSD</div>
+        <div><strong>ARSD Senior Secondary School</strong><small>Ajmeri Gate · New Delhi</small></div>
+      </a>
+      <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="navLinks">Menu ☰</button>
+      <div class="links" id="navLinks">
+        <a href="#about">About</a><a href="#academics">Academics</a><a href="#facilities">Facilities</a><a href="#principal">Principal</a><a href="#notices">Notices</a><a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
   <main>
-    <section class="hero" id="home"><div class="wrap">
-      <div class="eyebrow">Established 1938 · Atma Ram Trust</div>
-      <h1>Learning, character and opportunity for every student.</h1>
-      <p>Welcome to ARSD Senior Secondary School. Explore our academic information, school facilities, student activities and important announcements.</p>
-      <div class="actions"><a class="btn" href="#about">Discover our school</a><a class="btn alt" href="#admissions">Admission information</a></div>
-    </div></section>
-    <section id="about"><div class="wrap">
-      <div class="section-head"><div class="kicker">About the school</div><h2>A tradition of education since 1938</h2><p>ARSD Senior Secondary School is associated with Atma Ram Trust. The information below is being prepared for the school's public website and will be confirmed by the school before launch.</p></div>
-      <div class="about-grid"><div class="about-card"><h3>Our school</h3><p>ARSD Senior Secondary School provides school education for boys from Class VI to Class XII. The school follows the CBSE curriculum and English is the medium of instruction.</p><p>Our aim is to support students through academic learning, co-curricular opportunities and a positive school environment.</p></div>
-      <div class="facts"><div class="fact"><strong>1938</strong><span>Year established</span></div><div class="fact"><strong>VI–XII</strong><span>Classes</span></div><div class="fact"><strong>CBSE</strong><span>Board</span></div><div class="fact"><strong>English</strong><span>Medium of instruction</span></div></div></div>
-    </div></section>
-    <section class="soft"><div class="wrap"><div class="section-head"><div class="kicker">School leadership</div><h2>Principal's message</h2></div>
-      <div class="info-card principal"><blockquote>“Education is not only about academic progress; it is also about building confidence, responsibility and character.”</blockquote><strong>Mr Sunil Kumar</strong><div class="small">Principal · ARSD Senior Secondary School</div><p class="small">Draft message for school review. Replace with the Principal's approved message before publication.</p></div>
-    </div></section>
-    <section id="academics"><div class="wrap"><div class="section-head"><div class="kicker">Learning</div><h2>Academics</h2><p>The school offers senior secondary streams as shared for this draft. Detailed subject combinations will be added after confirmation.</p></div>
-      <div class="grid3"><article class="tile"><div class="symbol">🔬</div><h3>Science</h3><p>Senior secondary Science stream. Subject details to be confirmed.</p></article><article class="tile"><div class="symbol">📊</div><h3>Commerce</h3><p>Senior secondary Commerce stream. Subject details to be confirmed.</p></article><article class="tile"><div class="symbol">📚</div><h3>Arts</h3><p>Senior secondary Arts stream. Subject details to be confirmed.</p></article></div>
-    </div></section>
-    <section class="soft" id="facilities"><div class="wrap"><div class="section-head"><div class="kicker">Campus life</div><h2>Facilities & activities</h2></div>
-      <div class="grid3"><article class="tile"><div class="symbol">📖</div><h3>Library</h3><p>A space to read, explore and develop knowledge.</p></article><article class="tile"><div class="symbol">💻</div><h3>Computer Lab</h3><p>Computer learning and practical activities.</p></article><article class="tile"><div class="symbol">🧪</div><h3>Science Lab</h3><p>Practical learning to support science education.</p></article><article class="tile"><div class="symbol">🏟️</div><h3>Playground</h3><p>Space for physical activity and outdoor play.</p></article><article class="tile"><div class="symbol">🏐</div><h3>Volleyball</h3><p>Sports activity reported by the school project team.</p></article><article class="tile"><div class="symbol">🤝</div><h3>Student programmes</h3><p>Scouts, Guides and N.C.C. are listed in a public school directory; school confirmation pending.</p></article></div>
-    </div></section>
-    <section id="notices"><div class="wrap"><div class="section-head"><div class="kicker">Stay informed</div><h2>Latest notices</h2><p>Official circulars and announcements will appear here after they are approved by the school.</p></div>
-      <div class="notice-list"><div class="notice"><div class="date">INFO</div><div><strong>Notice board is being prepared</strong><p>School-approved notices and PDF circulars will be published here.</p></div></div></div>
-    </div></section>
-    <section class="admission" id="admissions"><div class="wrap"><div class="eyebrow">Admissions</div><h2>Admission enquiries</h2><p>Admissions are handled offline. Please contact or visit the school office for the current admission process, eligibility and required documents.</p><a class="btn" href="#contact">School contact details</a><p class="small">As reported for this draft, no student fees are charged. The school must verify the exact fee policy and any other compulsory charges before this statement is published as official information.</p></div></section>
-    <section id="contact"><div class="wrap"><div class="section-head"><div class="kicker">Get in touch</div><h2>Contact the school</h2><p>Contact information below is awaiting final verification.</p></div>
-      <div class="about-grid"><div class="info-card"><h3>School office</h3><p><strong>ARSD Senior Secondary School</strong></p><p>Ajmeri Gate / Kundewalan area, Delhi — complete official postal address to be confirmed.</p><p><strong>Email:</strong> <a href="mailto:arsd2127079@outlook.com">arsd2127079@outlook.com</a></p><p><strong>Phone:</strong> To be added after confirmation.</p></div><div class="info-card"><h3>School information</h3><p><strong>School hours:</strong> 7:50 AM – 1:50 PM</p><p><strong>Transport:</strong> Not available</p><p><strong>Admission mode:</strong> Offline</p><p><strong>Medium:</strong> English</p></div></div>
-    </div></section>
+    <section class="hero" id="home">
+      <div class="hero-inner">
+        <div class="eyebrow">A legacy of learning since 1938</div>
+        <h1>Building knowledge.<br><em>Shaping character.</em></h1>
+        <p>Welcome to Atma Ram Sanatan Dharma Senior Secondary School, where education, values and opportunity come together to support every student's growth.</p>
+        <div class="hero-actions"><a class="btn btn-gold" href="#about">Discover our school <span>↗</span></a><a class="btn btn-outline" href="#contact">Get in touch</a></div>
+        <div class="hero-note"><span class="dot"></span><span><b>CBSE affiliated school</b> · English medium · Classes VI–XII</span></div>
+      </div>
+    </section>
+
+    <div class="quickfacts" aria-label="School highlights">
+      <div class="fact"><strong>1938</strong><span>Established</span></div>
+      <div class="fact"><strong>VI–XII</strong><span>Classes</span></div>
+      <div class="fact"><strong>CBSE</strong><span>Board</span></div>
+      <div class="fact"><strong>English</strong><span>Medium</span></div>
+    </div>
+
+    <section id="about">
+      <div class="wrap about-grid">
+        <div class="about-panel reveal"><span class="since">Rooted in values</span><h3>A tradition of education and growth.</h3><p>Serving the school community with a commitment to learning, discipline and all-round development.</p></div>
+        <div class="about-copy reveal delay1">
+          <div class="kicker">About ARSD</div><h2>More than a place to study.</h2>
+          <p>Atma Ram Sanatan Dharma Senior Secondary School is located in the Ajmeri Gate area of Delhi. Established in 1938, the school is associated with Atma Ram Trust and provides English-medium education for Classes VI to XII.</p>
+          <p>Our aim is to encourage curiosity, responsibility and confidence while helping students build a strong foundation for the future.</p>
+          <div class="ticks"><div class="tick">CBSE curriculum</div><div class="tick">English medium</div><div class="tick">Science stream</div><div class="tick">Commerce stream</div><div class="tick">Arts stream</div><div class="tick">Boys' school</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="academics" id="academics">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="kicker">Learning pathways</div><h2>Academics that open doors.</h2><p>The school offers senior secondary streams to support different interests and future study goals. Subject combinations can be added after confirmation from the school.</p></div>
+        <div class="cards">
+          <article class="card reveal"><div class="card-icon">⚛</div><h3>Science</h3><p>Build a foundation in scientific thinking, exploration and problem-solving.</p></article>
+          <article class="card reveal delay1"><div class="card-icon">▤</div><h3>Commerce</h3><p>Explore business, finance and the principles that shape the world of commerce.</p></article>
+          <article class="card reveal delay2"><div class="card-icon">✦</div><h3>Arts</h3><p>Develop understanding of society, people, ideas and the world around us.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band" id="facilities">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="kicker" style="color:#f0d18c">Campus & beyond</div><h2>Spaces to learn and grow.</h2><p>Learning is strengthened through academic resources, sports and activities.</p></div>
+        <div class="facility-grid">
+          <div class="facility reveal"><span>▤</span><strong>Library</strong><small>Reading and study resources</small></div>
+          <div class="facility reveal delay1"><span>⌘</span><strong>Computer Lab</strong><small>Digital learning</small></div>
+          <div class="facility reveal delay2"><span>⚗</span><strong>Science Lab</strong><small>Practical exploration</small></div>
+          <div class="facility reveal delay3"><span>◉</span><strong>Playground</strong><small>Sports and activity</small></div>
+          <div class="facility reveal"><span>🏐</span><strong>Volleyball</strong><small>Sports participation</small></div>
+          <div class="facility reveal delay1"><span>♟</span><strong>Chess</strong><small>Strategy and concentration</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="principal">
+      <div class="wrap principal-grid">
+        <div class="principal-mark reveal"><div><div class="initial">SK</div><strong>Mr Sunil Kumar</strong><span class="muted">Principal</span></div></div>
+        <div class="principal-copy reveal delay1"><div class="kicker">A message from the principal</div><h2>Education for a brighter tomorrow.</h2>
+          <blockquote>“Education is the foundation of a brighter tomorrow.”</blockquote>
+          <p>At Atma Ram Sanatan Dharma Senior Secondary School, we believe that education goes beyond textbooks and examinations. Since 1938, our commitment has been to encourage learning, build strong values and inspire students to become responsible and confident individuals.</p>
+          <p>Our aim is to provide an environment where every student gets the opportunity to explore their abilities, develop knowledge and grow with integrity, discipline and curiosity.</p>
+          <span class="approval">Draft message — publish under the Principal's name only after his approval.</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="notices" style="background:#fff">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="kicker">Stay informed</div><h2>School notices & updates.</h2><p>Important announcements and downloadable school documents will be published here.</p></div>
+        <div class="notice reveal"><div><strong>Notice board is being prepared</strong><p>Official notices and PDF documents will appear here after the school administration publishes them.</p></div><span class="btn btn-outline" style="color:var(--navy);border-color:#cbd5e3;cursor:default">Coming soon</span></div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="wrap">
+        <div class="section-head reveal"><div class="kicker">Reach the school</div><h2>We welcome your enquiries.</h2><p>For verified admission and school-related information, please contact the school administration.</p></div>
+        <div class="contact-grid">
+          <div class="contact-card reveal"><h3>School information</h3>
+            <div class="contact-line"><b>Address</b> Kundewalan, Ajmeri Gate, Delhi – 110006</div>
+            <div class="contact-line"><b>Email</b> <a href="mailto:arsd2127079@outlook.com">arsd2127079@outlook.com</a></div>
+            <div class="contact-line"><b>Phone</b> To be added by school</div>
+            <div class="contact-line"><b>Timings</b> 7:50 AM – 1:50 PM</div>
+          </div>
+          <div class="contact-card reveal delay1"><h3>Admissions</h3>
+            <div class="contact-line"><b>Mode</b> Offline</div>
+            <div class="contact-line"><b>Classes</b> VI to XII</div>
+            <div class="contact-line"><b>Transport</b> Not available</div>
+            <div class="contact-line"><b>Enquiries</b> Please contact the school office</div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-  <footer><div class="wrap foot"><div><strong>ARSD Senior Secondary School</strong><div class="small">Delhi · Established 1938</div></div><div class="small">Website draft prepared for school review.<br>Official details, photographs and notices require school approval.</div></div></footer>
+  <footer><div class="footer-inner"><span><strong>ARSD Senior Secondary School</strong> · Delhi</span><span>Established 1938 · Website information subject to school confirmation</span><span>© <span id="year"></span> ARSD School</span></div></footer>
+
   <script>
-    const menu=document.getElementById('menu'),nav=document.getElementById('nav');
-    menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
-    nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => {
+      const opened = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(opened));
+    });
+    navLinks.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const revealItems = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const observer = new IntersectionObserver((entries, obs) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.14, rootMargin: '0px 0px -35px 0px' });
+      revealItems.forEach(item => observer.observe(item));
+    } else {
+      revealItems.forEach(item => item.classList.add('visible'));
+    }
   </script>
 </body>
 </html>
